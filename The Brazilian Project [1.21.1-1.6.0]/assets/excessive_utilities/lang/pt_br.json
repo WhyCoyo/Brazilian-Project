@@ -873,7 +873,7 @@
   "message.excessive_utilities.no_remove_soul_fragment": "Vida insuficiente para remover mais fragmentos de alma!",
   "message.excessive_utilities.second_chance_used": "Sua segunda chance foi esgotada!",
   "message.excessive_utilities.seconds_until_explosion": "Segundos até a explosão: %s",
-  "message.excessive_utilities.set_creative_harvest": "Definir bloco imitador como %s",
+  "message.excessive_utilities.set_creative_harvest": "Definir bloco mímico como %s",
   "message.excessive_utilities.ticks": "%s tiques",
   "message.excessive_utilities.tlm.assign.occupied": "O chunk %d, %d do Último Milênio já está atribuído a %s.",
   "message.excessive_utilities.tlm.assign.success": "Atribuído %s ao chunk %d, %d do Último Milênio.",
